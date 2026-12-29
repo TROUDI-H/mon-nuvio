@@ -1,0 +1,51 @@
+{
+  "name": "Mon Dépôt Rapide VF, Anime & Arabe",
+  "version": "1.0.0",
+  "scrapers": [
+    {
+      "id": "coflix",
+      "name": "Coflix (Films & Séries VF)",
+      "version": "2.2.1",
+      "description": "Le plus rapide pour films et séries en VF",
+      "filename": "https://githubusercontent.com",
+      "enabled": true,
+      "formats": ["mp4", "m3u8"]
+    },
+    {
+      "id": "frenchstream",
+      "name": "Frenchstream (Films & Séries VF)",
+      "version": "2.0.24",
+      "description": "Catalogue complet films et séries VF",
+      "filename": "https://githubusercontent.com",
+      "enabled": true,
+      "formats": ["mp4", "mkv", "m3u8"]
+    },
+    {
+      "id": "anime-sama",
+      "name": "Anime-Sama (Animes VF/VOSTFR)",
+      "version": "1.2.1",
+      "description": "Meilleur plugin rapide pour animes en VF",
+      "filename": "https://githubusercontent.com",
+      "enabled": true,
+      "formats": ["mp4", "mkv"]
+    },
+    {
+      "id": "akwam",
+      "name": "Akwam (Films & Séries Arabes)",
+      "version": "1.0.0",
+      "description": "Films et séries arabes en MP4 direct",
+      "filename": "https://githubusercontent.com",
+      "enabled": true,
+      "formats": ["mp4", "m3u8"]
+    },
+    {
+      "id": "faselhd",
+      "name": "FaselHD (Films & Séries Arabes)",
+      "version": "1.0.0",
+      "description": "Films internationaux sous-titrés arabe et séries",
+      "filename": "https://githubusercontent.com",
+      "enabled": true,
+      "formats": ["m3u8"]
+    }
+  ]
+}
